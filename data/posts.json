@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261208024553",
+    "timestamp": "08/12/2026 - 02:45",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261207092512",
     "timestamp": "07/12/2026 - 09:25",
     "category": "🎒 Tiện Ích Văn Phòng",
@@ -1060,23 +1078,5 @@
     "cons": "Dung lượng pin vừa phải, cần sạc lại sau khoảng 4-5 đêm sử dụng liên tục.",
     "verdict": "Phải sắm ngay một em về làm quà tặng hoặc decor bàn học thôi, đảm bảo nhìn là mê!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%90%C3%A8n+ng%E1%BB%A7+h%C3%ACnh+l%C3%A1t+b%C3%A1nh+m%C3%AC+toast+silicon"
-  },
-  {
-    "id": "20261105202739",
-    "timestamp": "05/11/2026 - 20:27",
-    "category": "🏠 Đồ gia dụng thông minh cho người lười",
-    "product_name": "Máy ép kem đánh răng tự động kèm kệ để bàn chải dán tường",
-    "price": "89.000đ",
-    "discount_tag": "Đã bán 50k+",
-    "title": "Chỉ lười mới hiểu: Bí kíp đánh răng không cần dùng tay nặn kem cực chill!",
-    "diary_note": "Ngày thứ 7 trong hành trình, mình đã tìm thấy giải pháp tối ưu hóa 30 giây buổi sáng cho hội người lười.",
-    "pros": [
-      "Thiết kế dán tường không cần khoan đục, tiết kiệm không gian",
-      "Tự động lấy lượng kem vừa đủ, không lo lãng phí",
-      "Tích hợp khay đựng bàn chải sạch sẽ, chống bụi bẩn"
-    ],
-    "cons": "Cần làm sạch ống bơm định kỳ để tránh kem bị khô cứng sau thời gian dài sử dụng.",
-    "verdict": "Đầu tư chưa tới 100k mà phòng tắm sang xịn như khách sạn, tội gì không thử?",
-    "raw_url": "https://shopee.vn/search?keyword=m%C3%A1y+nh%E1%BA%A3+kem+%C4%91%C3%A1nh+r%C4%83ng+t%E1%BB%B1+%C4%91%E1%BB%99ng"
   }
 ]
