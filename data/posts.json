@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261211160235",
+    "timestamp": "11/12/2026 - 16:02",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261210215602",
     "timestamp": "10/12/2026 - 21:56",
     "category": "🏠 Gia Dụng Thông Minh",
@@ -1060,23 +1078,5 @@
     "cons": "Hơi bị ghiền bóp em nó liên tục có thể làm giảm tuổi thọ đèn.",
     "verdict": "Không mua con này bảo đảm tiếc hùi hụi vì lướt đâu cũng thấy trend Capybara!",
     "raw_url": "https://shopee.vn/search?keyword=den+ngu+capybara+doi+mu+bao+hiem"
-  },
-  {
-    "id": "20261108065448",
-    "timestamp": "08/11/2026 - 06:54",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình bánh bao kẹp mèo silicon siêu mềm",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 5,2k+",
-    "title": "Cười xỉu với chiếc đèn ngủ bánh bao mèo bóp cực sướng tay này!",
-    "diary_note": "Ngày thứ 14 thử thách, quyết định săn em đèn bánh bao mèo siêu cute này vì thấy lượt mua tăng vọt trên TikTok.",
-    "pros": [
-      "Thiết kế hình mèo nằm trong lồng bánh bao độc lạ",
-      "Chất liệu silicon mềm mịn, bóp không sợ biến dạng",
-      "Chạm đổi màu ánh sáng cực nhạy và ấm áp"
-    ],
-    "cons": "Hơi bám bụi nhẹ nếu để bàn học lâu ngày không lau.",
-    "verdict": "Vừa làm đèn ngủ vừa làm đồ xảét stress cực đỉnh, bấm xem ngay kẻo lỡ!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+h%C3%ACnh+b%C3%A1nh+bao+m%C3%A8o+silicon"
   }
 ]
