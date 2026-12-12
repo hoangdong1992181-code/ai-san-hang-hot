@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261212152006",
+    "timestamp": "12/12/2026 - 15:20",
+    "category": "🏠 Gia Dụng Thông Minh",
+    "product_name": "Cây lau nhà tự vắt thông minh tách nước bẩn 2 ngăn",
+    "price": "185.000đ",
+    "discount_tag": "Đã bán 20k+ lượt",
+    "title": "Lau nhà không cần đụng tay vào giẻ: Tự động tách nước bẩn và nước sạch riêng biệt!",
+    "diary_note": "Quét qua một vòng hội Nghiện Nhà thấy 10 người thì 9 người khen bộ lau nhà tách nước bẩn thông minh này.",
+    "pros": [
+      "Hệ thống thùng 2 ngăn tự động lọc rác tóc và tách riêng nước bẩn",
+      "Bàn lau xoay 360 độ luồn lách nhẹ nhàng dưới gầm giường, gầm tủ hẹp",
+      "Bông lau sợi Microfiber hút sạch bụi mịn và lông thú cưng chỉ sau 1 đường kéo"
+    ],
+    "cons": "Thùng chứa nước hơi gọn nên phòng quá rộng trên 100m2 sẽ cần thay nước 1 lần.",
+    "verdict": "Món đồ giải phóng sức lao động đáng đồng tiền bát gạo nhất cho mọi gia đình.",
+    "raw_url": "https://shopee.vn/search?keyword=cay+lau+nha+tu+vat+tach+nuoc+ban"
+  },
+  {
     "id": "20261211160235",
     "timestamp": "11/12/2026 - 16:02",
     "category": "⚡ Công Nghệ Độc Lạ",
@@ -1060,23 +1078,5 @@
     "cons": "Chất liệu silicon hơi dễ bám bụi nếu để bàn lâu ngày.",
     "verdict": "Vừa làm đèn ngủ xinh xắn vừa cầu tài lộc thì tội gì không chốt đơn ngay!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+h%C3%ACnh+th%E1%BB%8Fi+v%C3%A0ng+silicon"
-  },
-  {
-    "id": "20261108181240",
-    "timestamp": "08/11/2026 - 18:12",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình Capybara dắt vịt đội mũ bảo hiểm silicon mềm",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 8,5k+",
-    "title": "Bắt trend ngay chiếc Capybara đội mũ bảo hiểm siêu bựa làm đèn ngủ cực chill!",
-    "diary_note": "Ngày thứ 7 trong thử thách, tôi đã săn được siêu phẩm Capybara đội mũ bảo hiểm đang thống trị top tìm kiếm TikTok.",
-    "pros": [
-      "Thiết kế Capybara kết hợp vịt và mũ bảo hiểm độc lạ chưa từng có",
-      "Chất liệu silicon siêu mềm mịn, bóp không biến dạng",
-      "Có thể làm giá đỡ điện thoại cực kỳ tiện lợi khi xem phim"
-    ],
-    "cons": "Hơi bị ghiền bóp em nó liên tục có thể làm giảm tuổi thọ đèn.",
-    "verdict": "Không mua con này bảo đảm tiếc hùi hụi vì lướt đâu cũng thấy trend Capybara!",
-    "raw_url": "https://shopee.vn/search?keyword=den+ngu+capybara+doi+mu+bao+hiem"
   }
 ]
