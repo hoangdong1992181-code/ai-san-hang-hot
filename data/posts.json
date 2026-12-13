@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261213140636",
+    "timestamp": "13/12/2026 - 14:06",
+    "category": "🏠 Gia Dụng Thông Minh",
+    "product_name": "Cây lau nhà tự vắt thông minh tách nước bẩn 2 ngăn",
+    "price": "185.000đ",
+    "discount_tag": "Đã bán 20k+ lượt",
+    "title": "Lau nhà không cần đụng tay vào giẻ: Tự động tách nước bẩn và nước sạch riêng biệt!",
+    "diary_note": "Quét qua một vòng hội Nghiện Nhà thấy 10 người thì 9 người khen bộ lau nhà tách nước bẩn thông minh này.",
+    "pros": [
+      "Hệ thống thùng 2 ngăn tự động lọc rác tóc và tách riêng nước bẩn",
+      "Bàn lau xoay 360 độ luồn lách nhẹ nhàng dưới gầm giường, gầm tủ hẹp",
+      "Bông lau sợi Microfiber hút sạch bụi mịn và lông thú cưng chỉ sau 1 đường kéo"
+    ],
+    "cons": "Thùng chứa nước hơi gọn nên phòng quá rộng trên 100m2 sẽ cần thay nước 1 lần.",
+    "verdict": "Món đồ giải phóng sức lao động đáng đồng tiền bát gạo nhất cho mọi gia đình.",
+    "raw_url": "https://shopee.vn/search?keyword=cay+lau+nha+tu+vat+tach+nuoc+ban"
+  },
+  {
     "id": "20261212152006",
     "timestamp": "12/12/2026 - 15:20",
     "category": "🏠 Gia Dụng Thông Minh",
@@ -1060,23 +1078,5 @@
     "cons": "Dây nguồn hơi ngắn nên cần cắm gần ổ cắm hoặc dùng cục sạc dự phòng.",
     "verdict": "Góc phòng thiếu sáng hay muốn có ảnh chill thì chốt đơn ngay kẻo lỡ!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%90%C3%A8n+ho%C3%A0ng+h%C3%B4n+mini+%C4%91%E1%BB%83+b%C3%A0n"
-  },
-  {
-    "id": "20261109073744",
-    "timestamp": "09/11/2026 - 07:37",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình thỏi vàng thần tài silicon đổi màu",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 5,2k+",
-    "title": "Ôm thỏi vàng ngủ mỗi đêm, sáng dậy thấy tài lộc ngập tràn!",
-    "diary_note": "Ngày làm việc thứ 26: Săn ngay món đồ decor vừa phát sáng vừa cầu may để đẩy mạnh tương lai tự lập tài chính.",
-    "pros": [
-      "Thiết kế hình thỏi vàng độc lạ, mang ý nghĩa tài lộc may mắn",
-      "Chất liệu silicon mềm mại, bóp dẻo không lo biến dạng",
-      "Cảm ứng chạm đổi màu LED cực chill làm đèn ngủ"
-    ],
-    "cons": "Chất liệu silicon hơi dễ bám bụi nếu để bàn lâu ngày.",
-    "verdict": "Vừa làm đèn ngủ xinh xắn vừa cầu tài lộc thì tội gì không chốt đơn ngay!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+h%C3%ACnh+th%E1%BB%8Fi+v%C3%A0ng+silicon"
   }
 ]
