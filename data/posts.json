@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261217181226",
+    "timestamp": "17/12/2026 - 18:12",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261217065125",
     "timestamp": "17/12/2026 - 06:51",
     "category": "🏠 Gia Dụng Thông Minh",
@@ -1060,23 +1078,5 @@
     "cons": "Hơi đói bụng vào ban đêm nếu để gần giường ngủ",
     "verdict": "Vừa làm đèn ngủ vừa là món đồ chơi giảm stress cực kỳ hợp lý cho hội mê eat clean!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+socola+silicon"
-  },
-  {
-    "id": "20261112075644",
-    "timestamp": "12/11/2026 - 07:56",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình Labubu silicon đổi màu dễ thương",
-    "price": "145.000đ",
-    "discount_tag": "Đã bán 5.4k+",
-    "title": "Bắt trend ngay em đèn Labubu silicon bóp cực êm, cứu tinh phòng tối!",
-    "diary_note": "Ngày thứ 11 săn hàng hot trend, tôi quyết định bắt sóng trend Labubu đang làm mưa làm gió để chốt đơn thần tốc.",
-    "pros": [
-      "Thiết kế hình Labubu hot trend cực kỳ đáng yêu",
-      "Chất liệu silicon mềm mịn, bóp dẻo không biến dạng",
-      "Cảm ứng đổi màu RGB lung linh, chạm là đổi màu"
-    ],
-    "cons": "Pin sạc dùng mức sáng cao nhất sẽ hơi nhanh hết một chút.",
-    "verdict": "Fan cứng Labubu mà bỏ qua chiếc đèn ngủ vừa chill vừa cưng này thì tiếc đứt ruột, bấm xem ngay kẻo lỡ!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+Labubu+silicon+%C4%91%E1%BB%95i+m%C3%A0u"
   }
 ]
