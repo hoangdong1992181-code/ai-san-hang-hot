@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261220173600",
+    "timestamp": "20/12/2026 - 17:36",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261220113639",
     "timestamp": "20/12/2026 - 11:36",
     "category": "🎒 Tiện Ích Văn Phòng",
@@ -1060,23 +1078,5 @@
     "cons": "Pin sạc đầy dùng được khoảng 4-5 đêm là phải cắm sạc lại.",
     "verdict": "Vừa làm đèn ngủ vừa là món đồ chơi xả stress cực đỉnh, bấm xem ngay kẻo lỡ deal hời!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%90%C3%A8n+ng%E1%BB%A7+v%E1%BB%8Bt+v%C3%A0ng+silicon+d%E1%BA%BBo"
-  },
-  {
-    "id": "20261116073725",
-    "timestamp": "16/11/2026 - 07:37",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn hoàng hôn phi hành gia mini xoay 360 độ",
-    "price": "79.000đ",
-    "discount_tag": "Đã bán 15k+",
-    "title": "Mang cả dải ngân hà vào phòng ngủ chỉ với 79 cành cực chill!",
-    "diary_note": "Ngày thứ 7 thử thách, mình quyết định săn món đồ decor đang làm mưa làm gió trên TikTok để kéo tương tác.",
-    "pros": [
-      "Ánh sáng hoàng hôn ảo diệu siêu hợp để sống ảo",
-      "Đầu phi hành gia xoay 360 độ linh hoạt",
-      "Cắm nguồn USB tiện lợi dùng được cả sạc dự phòng"
-    ],
-    "cons": "Dây cáp đi kèm hơi ngắn nên cần dùng thêm ổ cắm gần bàn.",
-    "verdict": "Phòng đẹp lên tầm cao mới mà giá lại hạt dẻ, bấm xem ngay kẻo lỡ!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%90%C3%A8n+ho%C3%A0ng+h%C3%B4n+phi+h%C3%A0nh+gia+mini"
   }
 ]
