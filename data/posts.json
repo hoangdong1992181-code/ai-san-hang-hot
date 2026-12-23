@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261223192648",
+    "timestamp": "23/12/2026 - 19:26",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261223065250",
     "timestamp": "23/12/2026 - 06:52",
     "category": "🏠 Gia Dụng Thông Minh",
@@ -1060,23 +1078,5 @@
     "cons": "Cần sạc đầy pin trước khi sử dụng để máy đạt lực hút mạnh nhất.",
     "verdict": "Đừng để cửa kính ố vàng làm mất thẩm mỹ căn nhà, chốt ngay để trải nghiệm cảm giác dọn nhà nhàn tênh!",
     "raw_url": "https://shopee.vn/search?keyword=m%C3%A1y+lau+k%C3%ADnh+c%E1%BA%A7m+tay+t%E1%BB%B1+%C4%91%E1%BB%99ng"
-  },
-  {
-    "id": "20261119082300",
-    "timestamp": "19/11/2026 - 08:23",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình thỏ con đeo túi xách silicon siêu mềm",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 5k+ - Giảm 40%",
-    "title": "Chao ôi chiếc đèn thỏ đeo túi xách cưng xỉu, nhìn là muốn sờ!",
-    "diary_note": "Ngày thứ 26 của thử thách, tôi quyết định săn thêm em thỏ đeo túi cực hot này để chiều lòng các thượng đế hệ sến súa.",
-    "pros": [
-      "Chất liệu silicon mềm mịn bóp không lo biến dạng",
-      "Đổi màu ánh sáng linh hoạt chỉ bằng một cú chạm",
-      "Thiết kế hình thỏ đeo túi thời trang cực kỳ độc lạ"
-    ],
-    "cons": "Dung lượng pin vừa phải, khoảng 3-4 ngày cần sạc lại một lần.",
-    "verdict": "Bấm xem ngay kẻo lỡ mã giảm giá sâu nhất tuần này bạn ơi!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%90%C3%A8n+ng%E1%BB%A7+c%E1%BA%A3m+%E1%BB%A9ng+h%C3%ACnh+th%E1%BB%8F+con+%C4%91eo+t%C3%BAi+x%C3%A1ch+silicon"
   }
 ]
