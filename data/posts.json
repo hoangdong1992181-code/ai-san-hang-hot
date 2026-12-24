@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261224192257",
+    "timestamp": "24/12/2026 - 19:22",
+    "category": "✨ Decor Phòng Chill",
+    "product_name": "Đèn LED hoàng hôn Sunset Lamp chiếu tường 16 màu kèm Remote",
+    "price": "65.000đ",
+    "discount_tag": "Siêu Rẻ Dưới 100k",
+    "title": "Hô biến góc phòng ngủ đơn điệu thành studio chụp ảnh cực nghệ chỉ với 65 cành!",
+    "diary_note": "Đêm hôm lọ mọ đi săn đồ decor giá hạt dẻ, phát hiện chiếc đèn sống ảo quốc dân này đang giảm giá chạm đáy.",
+    "pros": [
+      "Tích hợp 16 màu ánh sáng hoàng hôn và cầu vồng, chỉnh trực tiếp bằng điều khiển từ xa",
+      "Thấu kính pha lê dày cho ánh sáng tỏa tròn sắc nét, làm đèn ngủ cực chill",
+      "Cắm cổng USB tiện lợi vào củ sạc điện thoại hoặc pin dự phòng đều sáng rực"
+    ],
+    "cons": "Thân đèn bằng hợp kim nhẹ nên cần đặt trên mặt phẳng cố định.",
+    "verdict": "Giá rẻ như cho, mua về bật lên nghe nhạc hoặc chụp ảnh sống ảo đều hết nước chấm!",
+    "raw_url": "https://shopee.vn/search?keyword=den+hoang+hon+sunset+lamp+16+mau"
+  },
+  {
     "id": "20261224070024",
     "timestamp": "24/12/2026 - 07:00",
     "category": "🏠 Gia Dụng Thông Minh",
@@ -1060,23 +1078,5 @@
     "cons": "Pin sạc đầy dùng được khoảng 6-8 tiếng tùy độ sáng",
     "verdict": "Đừng bỏ lỡ em nó nếu phòng ngủ của bạn thiếu chút vị ngọt ngào và đáng yêu nhé!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+Labubu+phi+h%C3%A0nh+gia+silicon"
-  },
-  {
-    "id": "20261120080228",
-    "timestamp": "20/11/2026 - 08:02",
-    "category": "🏠 Đồ gia dụng thông minh cho người lười",
-    "product_name": "Máy làm sạch bàn phím và khe hẹp đa năng 7 trong 1",
-    "price": "89.000đ",
-    "discount_tag": "Đang Flash Sale -40%",
-    "title": "Bàn phím bẩn đến mức kinh dị? Phụ kiện này cứu nguy trong 1 nốt nhạc!",
-    "diary_note": "Ngày thứ 7 của thử thách, mình đã tìm thấy giải pháp dọn dẹp sạch bong kin kít cho những góc máy tính mà trước giờ mình toàn bỏ mặc.",
-    "pros": [
-      "Thiết kế 7 trong 1 tích hợp chổi, đầu gắp, bình xịt, cực gọn",
-      "Làm sạch sâu được cả những khe hẹp nhất của tai nghe và bàn phím",
-      "Chất liệu nhựa ABS cao cấp, bền bỉ và rất sang trọng"
-    ],
-    "cons": "Đầu chổi nhỏ nên cần nhẹ tay để tránh làm rụng lông bàn chải sau thời gian dài sử dụng.",
-    "verdict": "Đừng để bụi bẩn 'nuốt chửng' gear của bạn, sở hữu ngay để bàn làm việc luôn sạch như mới!",
-    "raw_url": "https://shopee.vn/search?keyword=b%E1%BB%99+v%E1%BB%87+sinh+b%C3%A0n+ph%C3%ADm+7+trong+1"
   }
 ]
