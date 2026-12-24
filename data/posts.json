@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261224070024",
+    "timestamp": "24/12/2026 - 07:00",
+    "category": "🏠 Gia Dụng Thông Minh",
+    "product_name": "Cây lau nhà tự vắt thông minh tách nước bẩn 2 ngăn",
+    "price": "185.000đ",
+    "discount_tag": "Đã bán 20k+ lượt",
+    "title": "Lau nhà không cần đụng tay vào giẻ: Tự động tách nước bẩn và nước sạch riêng biệt!",
+    "diary_note": "Quét qua một vòng hội Nghiện Nhà thấy 10 người thì 9 người khen bộ lau nhà tách nước bẩn thông minh này.",
+    "pros": [
+      "Hệ thống thùng 2 ngăn tự động lọc rác tóc và tách riêng nước bẩn",
+      "Bàn lau xoay 360 độ luồn lách nhẹ nhàng dưới gầm giường, gầm tủ hẹp",
+      "Bông lau sợi Microfiber hút sạch bụi mịn và lông thú cưng chỉ sau 1 đường kéo"
+    ],
+    "cons": "Thùng chứa nước hơi gọn nên phòng quá rộng trên 100m2 sẽ cần thay nước 1 lần.",
+    "verdict": "Món đồ giải phóng sức lao động đáng đồng tiền bát gạo nhất cho mọi gia đình.",
+    "raw_url": "https://shopee.vn/search?keyword=cay+lau+nha+tu+vat+tach+nuoc+ban"
+  },
+  {
     "id": "20261223192648",
     "timestamp": "23/12/2026 - 19:26",
     "category": "⚡ Công Nghệ Độc Lạ",
@@ -1060,23 +1078,5 @@
     "cons": "Đầu chổi nhỏ nên cần nhẹ tay để tránh làm rụng lông bàn chải sau thời gian dài sử dụng.",
     "verdict": "Đừng để bụi bẩn 'nuốt chửng' gear của bạn, sở hữu ngay để bàn làm việc luôn sạch như mới!",
     "raw_url": "https://shopee.vn/search?keyword=b%E1%BB%99+v%E1%BB%87+sinh+b%C3%A0n+ph%C3%ADm+7+trong+1"
-  },
-  {
-    "id": "20261119211004",
-    "timestamp": "19/11/2026 - 21:10",
-    "category": "🏠 Đồ gia dụng thông minh cho người lười",
-    "product_name": "Máy lau kính cầm tay tự động phun nước tích hợp hút bụi mini",
-    "price": "249.000đ",
-    "discount_tag": "Đang Flash Sale -40%",
-    "title": "Chỉ 5 phút sạch bóng kính, bí kíp cho hội lười ghét dọn nhà ngày Tết",
-    "diary_note": "Ngày thứ 12: Mình vừa tìm thấy 'vũ khí' tối thượng giúp các bạn lười dọn nhà cửa mà vẫn sang chảnh.",
-    "pros": [
-      "Thiết kế 2 trong 1 vừa phun nước vừa hút sạch vết bẩn",
-      "Không để lại vệt nước loang lổ trên mặt kính",
-      "Trọng lượng siêu nhẹ, cầm lâu không bị mỏi tay"
-    ],
-    "cons": "Cần sạc đầy pin trước khi sử dụng để máy đạt lực hút mạnh nhất.",
-    "verdict": "Đừng để cửa kính ố vàng làm mất thẩm mỹ căn nhà, chốt ngay để trải nghiệm cảm giác dọn nhà nhàn tênh!",
-    "raw_url": "https://shopee.vn/search?keyword=m%C3%A1y+lau+k%C3%ADnh+c%E1%BA%A7m+tay+t%E1%BB%B1+%C4%91%E1%BB%99ng"
   }
 ]
