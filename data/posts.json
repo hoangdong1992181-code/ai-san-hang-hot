@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261230200148",
+    "timestamp": "30/12/2026 - 20:01",
+    "category": "✨ Decor Phòng Chill",
+    "product_name": "Đèn LED hoàng hôn Sunset Lamp chiếu tường 16 màu kèm Remote",
+    "price": "65.000đ",
+    "discount_tag": "Siêu Rẻ Dưới 100k",
+    "title": "Hô biến góc phòng ngủ đơn điệu thành studio chụp ảnh cực nghệ chỉ với 65 cành!",
+    "diary_note": "Đêm hôm lọ mọ đi săn đồ decor giá hạt dẻ, phát hiện chiếc đèn sống ảo quốc dân này đang giảm giá chạm đáy.",
+    "pros": [
+      "Tích hợp 16 màu ánh sáng hoàng hôn và cầu vồng, chỉnh trực tiếp bằng điều khiển từ xa",
+      "Thấu kính pha lê dày cho ánh sáng tỏa tròn sắc nét, làm đèn ngủ cực chill",
+      "Cắm cổng USB tiện lợi vào củ sạc điện thoại hoặc pin dự phòng đều sáng rực"
+    ],
+    "cons": "Thân đèn bằng hợp kim nhẹ nên cần đặt trên mặt phẳng cố định.",
+    "verdict": "Giá rẻ như cho, mua về bật lên nghe nhạc hoặc chụp ảnh sống ảo đều hết nước chấm!",
+    "raw_url": "https://shopee.vn/search?keyword=den+hoang+hon+sunset+lamp+16+mau"
+  },
+  {
     "id": "20261230073551",
     "timestamp": "30/12/2026 - 07:35",
     "category": "🏠 Gia Dụng Thông Minh",
@@ -1060,23 +1078,5 @@
     "cons": "Cổng sạc Micro-USB đời cũ thay vì Type-C.",
     "verdict": "Decor góc học tập hay làm quà tặng là hết nước chấm, bấm xem ngay kẻo lỡ!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+ph%C3%B4+mai+silicon+d%E1%BA%BBo"
-  },
-  {
-    "id": "20261126090840",
-    "timestamp": "26/11/2026 - 09:08",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình thỏi son môi cao cấp đổi màu silicon dẻo",
-    "price": "145.000đ",
-    "discount_tag": "Đã bán 8.5k+ - Hot Trend TikTok",
-    "title": "Đèn ngủ hình thỏi son siêu độc lạ, phòng ngủ xinh lung linh chỉ trong 1 nốt nhạc!",
-    "diary_note": "Ngày thứ 7 thử thách săn hàng hot trend, mình quyết định chọn thỏi son đèn ngủ này vì độ độc lạ và khả năng chốt đơn cực cao của giới trẻ.",
-    "pros": [
-      "Thiết kế hình thỏi son cực kỳ độc lạ, bắt mắt",
-      "Chất liệu silicon mềm mại, bóp dẻo không lo biến dạng",
-      "Cảm ứng chạm đổi màu linh hoạt, ánh sáng dịu nhẹ không chói mắt"
-    ],
-    "cons": "Dung lượng pin vừa phải, cần sạc lại sau khoảng 3-4 đêm sử dụng liên tục.",
-    "verdict": "Món quà decor vừa sang chảnh vừa cute hết nấc, bấm xem ngay kẻo lỡ mã giảm giá sâu!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+h%C3%ACnh+th%E1%BB%8Fi+son+silicon+d%E1%BA%BBo"
   }
 ]
