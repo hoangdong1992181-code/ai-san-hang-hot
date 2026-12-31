@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261231202354",
+    "timestamp": "31/12/2026 - 20:23",
+    "category": "✨ Decor Phòng Chill",
+    "product_name": "Đèn LED hoàng hôn Sunset Lamp chiếu tường 16 màu kèm Remote",
+    "price": "65.000đ",
+    "discount_tag": "Siêu Rẻ Dưới 100k",
+    "title": "Hô biến góc phòng ngủ đơn điệu thành studio chụp ảnh cực nghệ chỉ với 65 cành!",
+    "diary_note": "Đêm hôm lọ mọ đi săn đồ decor giá hạt dẻ, phát hiện chiếc đèn sống ảo quốc dân này đang giảm giá chạm đáy.",
+    "pros": [
+      "Tích hợp 16 màu ánh sáng hoàng hôn và cầu vồng, chỉnh trực tiếp bằng điều khiển từ xa",
+      "Thấu kính pha lê dày cho ánh sáng tỏa tròn sắc nét, làm đèn ngủ cực chill",
+      "Cắm cổng USB tiện lợi vào củ sạc điện thoại hoặc pin dự phòng đều sáng rực"
+    ],
+    "cons": "Thân đèn bằng hợp kim nhẹ nên cần đặt trên mặt phẳng cố định.",
+    "verdict": "Giá rẻ như cho, mua về bật lên nghe nhạc hoặc chụp ảnh sống ảo đều hết nước chấm!",
+    "raw_url": "https://shopee.vn/search?keyword=den+hoang+hon+sunset+lamp+16+mau"
+  },
+  {
     "id": "20261231073947",
     "timestamp": "31/12/2026 - 07:39",
     "category": "⚡ Công Nghệ Độc Lạ",
@@ -1060,23 +1078,5 @@
     "cons": "Vì bề mặt silicon mịn nên dễ bám bụi nhẹ nếu để nơi không sạch sẽ.",
     "verdict": "Vừa làm đèn ngủ vừa làm đồ chơi xả stress quá hời, bấm xem ngay kẻo lỡ!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+c%E1%BB%A7+khoai+lang+silicon"
-  },
-  {
-    "id": "20261127092500",
-    "timestamp": "27/11/2026 - 09:25",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình bánh béo bơ Capybara đội vỏ cam silicon siêu mềm",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 8.5k+",
-    "title": "Cười xỉu với Capybara đội vỏ cam: Đèn ngủ dẻo bóp cực chill!",
-    "diary_note": "Ngày thứ 7 trong thử thách, tôi quyết định chọn linh thú Capybara đội vỏ cam để đốn tim giới trẻ.",
-    "pros": [
-      "Chất liệu silicon siêu mềm bóp không sợ hỏng",
-      "Ánh sáng vàng ấm dịu mắt không gây chói",
-      "Tích hợp pin sạc USB tiện lợi mang đi du lịch"
-    ],
-    "cons": "Hơi tốn pin nếu bật xuyên đêm ở độ sáng cao nhất",
-    "verdict": "Bấm xem ngay để rước chiếc Capybara dễ thương này về phòng ngủ thôi!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+capybara+%C4%91%E1%BB%99i+v%E1%BB%8F+cam"
   }
 ]
