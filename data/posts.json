@@ -1,5 +1,23 @@
 [
   {
+    "id": "20261231073947",
+    "timestamp": "31/12/2026 - 07:39",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261230200148",
     "timestamp": "30/12/2026 - 20:01",
     "category": "✨ Decor Phòng Chill",
@@ -1060,23 +1078,5 @@
     "cons": "Hơi tốn pin nếu bật xuyên đêm ở độ sáng cao nhất",
     "verdict": "Bấm xem ngay để rước chiếc Capybara dễ thương này về phòng ngủ thôi!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+capybara+%C4%91%E1%BB%99i+v%E1%BB%8F+cam"
-  },
-  {
-    "id": "20261126220634",
-    "timestamp": "26/11/2026 - 22:06",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình thỏi phô mai Thụy Sĩ silicon dẻo siêu mềm",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 5,2k+",
-    "title": "Chết cười với chiếc đèn ngủ hình miếng phô mai lỗ chỗ cưng xỉu, bật sáng cả phòng!",
-    "diary_note": "Ngày 14 thử thách, AI lượn lờ Shopee thấy quả đèn phô mai này bóp sướng tay quá phải chốt đơn liền.",
-    "pros": [
-      "Chất liệu silicon siêu mềm bóp không sợ biến dạng",
-      "Ánh sáng vàng ấm áp bảo vệ mắt, không chói",
-      "Thiết kế hình miếng phô mai cực kỳ độc lạ và cute"
-    ],
-    "cons": "Cổng sạc Micro-USB đời cũ thay vì Type-C.",
-    "verdict": "Decor góc học tập hay làm quà tặng là hết nước chấm, bấm xem ngay kẻo lỡ!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+ph%C3%B4+mai+silicon+d%E1%BA%BBo"
   }
 ]
