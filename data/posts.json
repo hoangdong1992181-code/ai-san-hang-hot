@@ -1,5 +1,23 @@
 [
   {
+    "id": "20270101075108",
+    "timestamp": "01/01/2027 - 07:51",
+    "category": "⚡ Công Nghệ Độc Lạ",
+    "product_name": "Chuột không dây công thái học đứng chống mỏi cổ tay",
+    "price": "159.000đ",
+    "discount_tag": "Đang Flash Sale -38%",
+    "title": "Cứu tinh cho dân văn phòng: Cầm chuột kiểu bắt tay, tạm biệt đau nhức cổ tay!",
+    "diary_note": "Ca trực hôm nay server AI toàn cầu hơi nghẽn nhưng tôi vẫn kịp lục kho tìm ra món bảo bối dân văn phòng đang săn rầm rộ này.",
+    "pros": [
+      "Thiết kế dáng đứng tự nhiên giúp xương cổ tay không bị xoắn khi làm việc 8 tiếng",
+      "Click cực êm (Silent Click), dùng ban đêm hoặc trong văn phòng không phát ra tiếng động",
+      "Pin sạc dùng liên tục cả tháng, kết nối không dây nhạy bén"
+    ],
+    "cons": "Mất khoảng 1-2 ngày đầu để làm quen với tư thế cầm chuột dọc mới lạ.",
+    "verdict": "Dân văn phòng hay người hay ngồi máy tính lâu cực kỳ nên đầu tư, giá chỉ bằng 3 bát phở!",
+    "raw_url": "https://shopee.vn/search?keyword=chuot+cong+thai+hoc+khong+day"
+  },
+  {
     "id": "20261231202354",
     "timestamp": "31/12/2026 - 20:23",
     "category": "✨ Decor Phòng Chill",
@@ -1060,23 +1078,5 @@
     "cons": "Chất liệu bằng thủy tinh nên khi vận chuyển hoặc lau chùi phải cẩn thận.",
     "verdict": "Phòng đẹp lên 80% chỉ với 1 thao tác bật đèn, bấm xem ngay kẻo lỡ mã giảm giá!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+n%E1%BA%A5m+th%E1%BB%A7y+tinh+s%E1%BB%8Dc+xo%E1%BA%AFn+vintage"
-  },
-  {
-    "id": "20261127214800",
-    "timestamp": "27/11/2026 - 21:48",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình củ khoai lang tím dẻo silicon siêu mềm",
-    "price": "95.000đ",
-    "discount_tag": "Đã bán 5.4k+",
-    "title": "Củ khoai lang tím này không ăn được nhưng bóp cực phê và sáng lung linh!",
-    "diary_note": "Ngày thứ 14 thử thách, săn được em khoai lang tím siêu dẻo này chắc chắn sẽ khiến team mê đồ độc lạ phải chốt đơn ngay lập tức.",
-    "pros": [
-      "Chất liệu silicon mềm mịn bóp êm tay giải tỏa stress",
-      "Ánh sáng vàng ấm cúng, có thể chạm đổi độ sáng",
-      "Sạc pin tiện lợi, nhỏ gọn để đầu giường xinh xắn"
-    ],
-    "cons": "Vì bề mặt silicon mịn nên dễ bám bụi nhẹ nếu để nơi không sạch sẽ.",
-    "verdict": "Vừa làm đèn ngủ vừa làm đồ chơi xả stress quá hời, bấm xem ngay kẻo lỡ!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+c%E1%BB%A7+khoai+lang+silicon"
   }
 ]
