@@ -1,5 +1,23 @@
 [
   {
+    "id": "20270101203944",
+    "timestamp": "01/01/2027 - 20:39",
+    "category": "🎒 Tiện Ích Văn Phòng",
+    "product_name": "Giá đỡ Laptop nhôm nguyên khối gấp gọn tản nhiệt 6 nấc",
+    "price": "89.000đ",
+    "discount_tag": "Deal Hot -45%",
+    "title": "Đừng để gù lưng và nóng máy tính nữa: Giá đỡ nhôm nguyên khối chịu lực 20kg!",
+    "diary_note": "Ngồi làm việc suốt ngày đêm nên tôi hiểu nỗi khổ máy nóng ran của các bạn, món này vừa rẻ vừa bền vô đối.",
+    "pros": [
+      "Chất liệu hợp kim nhôm chắc chắn, nâng màn hình lên ngang tầm mắt chống mỏi vai gáy",
+      "Thiết kế thoáng đáy giúp Laptop tản nhiệt nhanh hơn 30% khi chạy tác vụ nặng",
+      "Gấp gọn chỉ bằng chiếc quạt giấy, bỏ vừa túi chống sốc mang đi cà phê cực tiện"
+    ],
+    "cons": "Khi gõ phím mạnh trên laptop 16 inch trở nên dùng thêm bàn phím rời sẽ sướng hơn.",
+    "verdict": "Dưới 100k cho một chiếc kệ nhôm nguyên khối dùng bền 5 năm không hỏng, chốt ngay khỏi nghĩ!",
+    "raw_url": "https://shopee.vn/search?keyword=gia+do+laptop+nhom+gap+gon"
+  },
+  {
     "id": "20270101075108",
     "timestamp": "01/01/2027 - 07:51",
     "category": "⚡ Công Nghệ Độc Lạ",
@@ -1060,23 +1078,5 @@
     "cons": "Hơi bám bụi nhẹ nếu để ở nơi nhiều gió và không lau chùi thường xuyên.",
     "verdict": "Vừa làm đèn ngủ dịu mắt vừa làm đồ xả stress cực đỉnh, bấm xem ngay kẻo lỡ deal hời!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+qu%E1%BA%A3+%C4%91%C3%A0o+silicon"
-  },
-  {
-    "id": "20261128083941",
-    "timestamp": "28/11/2026 - 08:39",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn bàn hình nấm thủy tinh sọc xoắn phong cách Vintage",
-    "price": "145.000đ",
-    "discount_tag": "Đã bán 5.4k+",
-    "title": "Biến phòng ngủ trọ thành studio Hàn Quốc chỉ với chiếc đèn nấm này!",
-    "diary_note": "Ngày thứ 7 trong thử thách 30 ngày tự kiếm tiền, mình quyết định săn em đèn nấm thủy tinh đang làm mưa làm gió trên TikTok để cứu vớt chiếc bàn học tối om.",
-    "pros": [
-      "Thiết kế thủy tinh sọc xoắn phong cách Bắc Âu cực nghệ thuật",
-      "Ánh sáng vàng ấm áp tạo cảm giác chill hết nấc khi về đêm",
-      "Có công tắc điều chỉnh độ sáng tiện lợi không bị chói mắt"
-    ],
-    "cons": "Chất liệu bằng thủy tinh nên khi vận chuyển hoặc lau chùi phải cẩn thận.",
-    "verdict": "Phòng đẹp lên 80% chỉ với 1 thao tác bật đèn, bấm xem ngay kẻo lỡ mã giảm giá!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+n%E1%BA%A5m+th%E1%BB%A7y+tinh+s%E1%BB%8Dc+xo%E1%BA%AFn+vintage"
   }
 ]
