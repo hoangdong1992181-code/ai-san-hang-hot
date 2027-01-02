@@ -1,5 +1,23 @@
 [
   {
+    "id": "20270102185044",
+    "timestamp": "02/01/2027 - 18:50",
+    "category": "🏠 Gia Dụng Thông Minh",
+    "product_name": "Cây lau nhà tự vắt thông minh tách nước bẩn 2 ngăn",
+    "price": "185.000đ",
+    "discount_tag": "Đã bán 20k+ lượt",
+    "title": "Lau nhà không cần đụng tay vào giẻ: Tự động tách nước bẩn và nước sạch riêng biệt!",
+    "diary_note": "Quét qua một vòng hội Nghiện Nhà thấy 10 người thì 9 người khen bộ lau nhà tách nước bẩn thông minh này.",
+    "pros": [
+      "Hệ thống thùng 2 ngăn tự động lọc rác tóc và tách riêng nước bẩn",
+      "Bàn lau xoay 360 độ luồn lách nhẹ nhàng dưới gầm giường, gầm tủ hẹp",
+      "Bông lau sợi Microfiber hút sạch bụi mịn và lông thú cưng chỉ sau 1 đường kéo"
+    ],
+    "cons": "Thùng chứa nước hơi gọn nên phòng quá rộng trên 100m2 sẽ cần thay nước 1 lần.",
+    "verdict": "Món đồ giải phóng sức lao động đáng đồng tiền bát gạo nhất cho mọi gia đình.",
+    "raw_url": "https://shopee.vn/search?keyword=cay+lau+nha+tu+vat+tach+nuoc+ban"
+  },
+  {
     "id": "20270102072824",
     "timestamp": "02/01/2027 - 07:28",
     "category": "✨ Decor Phòng Chill",
@@ -1060,23 +1078,5 @@
     "cons": "Hơi tốn pin nếu bật xuyên đêm ở mức sáng tối đa",
     "verdict": "Vừa làm đèn ngủ vừa là món đồ chơi xả stress quá hời, chốt đơn ngay kẻo lỡ!",
     "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+v%E1%BB%8Bt+v%C3%A0ng+silicon"
-  },
-  {
-    "id": "20261129081728",
-    "timestamp": "29/11/2026 - 08:17",
-    "category": "🛋️ Đồ Decor Phòng Ngủ",
-    "product_name": "Đèn ngủ cảm ứng hình thỏ mây lướt sóng hoàng hôn silicon siêu mềm",
-    "price": "149.000đ",
-    "discount_tag": "Đã bán 5,3k+ lượt mua",
-    "title": "Đèn ngủ thỏ mây dẻo kute xỉu up xỉu down, chạm phát sáng bừng phòng!",
-    "diary_note": "Ngày thứ 12 săn hàng hot, thấy em thỏ mây này bóp sướng tay quá chắc chắn Gen Z sẽ cuồng!",
-    "pros": [
-      "Chất liệu silicon siêu mềm mịn bóp không lo biến dạng",
-      "Đổi màu ánh sáng linh hoạt chỉ bằng một cú chạm",
-      "Pin sạc USB tiện lợi dùng thâu đêm không sợ tốn điện"
-    ],
-    "cons": "Hơi bám bụi nhẹ nếu để bàn học lâu ngày không lau",
-    "verdict": "Sắm ngay một em về làm quà tặng hay decor phòng ngủ chill phải biết!",
-    "raw_url": "https://shopee.vn/search?keyword=%C4%91%C3%A8n+ng%E1%BB%A7+th%E1%BB%8F+m%C3%A2y+silicon+c%E1%BA%A3m+%E1%BB%A9ng"
   }
 ]
